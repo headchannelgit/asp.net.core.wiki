@@ -1,4 +1,4 @@
-## 2. MVC 6
+_https://docs.microsoft.com/en-us/aspnet/core/mvc/overview_
  
 ##### 2.1. Obsługa MVC
 - Utwórz kontroler Home + Widok
