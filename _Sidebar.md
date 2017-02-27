@@ -19,7 +19,7 @@
 
 [10. AngularJS](../wiki/AngularJS)
 
-[7. Pierwsze kroki](../wiki/Pierwsze-kroki)
+[11. Minifying JS](../wiki/Minifying-JS)
 
 
 
