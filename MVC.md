@@ -74,8 +74,7 @@
     @addTagHelper "*, Microsoft.AspNetCore.Mvc.TagHelpers"
     ```
 - Utwórz strone Contact (controller, model, widok), pokaż ze tag helpers działają
-    
-    widok:
+ widok:
 
     ```html
     <form method="post">
