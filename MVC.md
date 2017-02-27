@@ -76,6 +76,7 @@
 - Utwórz strone Contact (controller, model, widok), pokaż ze tag helpers działają
     
     widok:
+
     ```html
     <form method="post">
     <label asp-for="Name"></label>
