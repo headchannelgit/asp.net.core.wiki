@@ -1,5 +1,5 @@
 
-[1. Pierwsze kroki](../Pierwsze-kroki)
+[1. Pierwsze kroki](../wiki/Pierwsze-kroki)
 
 [2. MVC 6](../MVC)
 
