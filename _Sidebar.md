@@ -1,16 +1,18 @@
 
-[[1. Pierwsze kroki]]
+[1. Pierwsze kroki](../Pierwsze-kroki)
 
-[[2. Pierwsze kroki]]
+[2. MVC 6](../MVC)
 
-[[3. Pierwsze kroki]]
+[3. Javascript](../Javascript)
 
-[[4. Pierwsze kroki]]
+[4. Wstrzykiwanie zależności](../Wstrzykiwanie-zależności)
 
-[[5. Pierwsze kroki]]
+[5. Pierwsze kroki](../Pierwsze-kroki)
 
-[[6. Pierwsze kroki]]
+[6. Pierwsze kroki](../Pierwsze-kroki)
 
-[[7. Pierwsze kroki]]
+[7. Pierwsze kroki](../Pierwsze-kroki)
+
+
 
 
