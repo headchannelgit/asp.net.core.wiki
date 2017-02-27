@@ -74,38 +74,43 @@
     @addTagHelper "*, Microsoft.AspNetCore.Mvc.TagHelpers"
     ```
 - Utwórz strone Contact (controller, model, widok), pokaż ze tag helpers działają
- widok:
+ 
+widok:
 
-    ```html
-    <form method="post">
-    <label asp-for="Name"></label>
-    <input asp-for="Name" />
-    <label asp-for="Email"></label>
-    <input type="email" asp-for="Email" />
-    <label asp-for="Message"></label>
-    <textarea cols="40" rows="4" asp-for="Message"></textarea>
-    <div>
-        <input type="submit" value="Send Message" />
-    </div>
-    </form>
-    ```
-    model:
-    ```csharp
-    public class ContactVM
-    {
-        public string Name { get; set; }
-        public string Email { get; set; }
-        public string Message { get; set; }
-    }
-    ```
-    Jeśli intelisense nie działa:
-    ```json
-      "Microsoft.AspNetCore.Razor.Tools": {
-      "version": "1.0.0-preview2-final",
-      "type": "build"
-    },
-    ```
-    > Trzeba wpis zduplikować jako dependencies i tools
+```html
+	<form method="post">
+	<label asp-for="Name"></label>
+	<input asp-for="Name" />
+	<label asp-for="Email"></label>
+	<input type="email" asp-for="Email" />
+	<label asp-for="Message"></label>
+	<textarea cols="40" rows="4" asp-for="Message"></textarea>
+	<div>
+		<input type="submit" value="Send Message" />
+	</div>
+	</form>
+```
+
+model:
+
+```csharp
+	public class ContactVM
+	{
+		public string Name { get; set; }
+		public string Email { get; set; }
+		public string Message { get; set; }
+	}
+```
+Jeśli intelisense nie działa:
+
+```json
+	  "Microsoft.AspNetCore.Razor.Tools": {
+	  "version": "1.0.0-preview2-final",
+	  "type": "build"
+	},
+```
+
+> Trzeba wpis zduplikować jako dependencies i tools
 
 - Pokaż jak utworzyć własny tag helper
     
@@ -141,16 +146,18 @@
     <link href="~/lib/bootstrap/dist/css/bootstrap.css" rel="stylesheet" />
     ```
 - RowTagHelper.cs
-    ```csharp
-    public class RowTagHelper : TagHelper
-    {
-        public override void Process(TagHelperContext context, TagHelperOutput output)
-        {
-            output.TagName = "div";
-            output.Attributes.SetAttribute("class", "row");
-        }
-    }
-    ```
+
+```csharp
+	public class RowTagHelper : TagHelper
+	{
+		public override void Process(TagHelperContext context, TagHelperOutput output)
+		{
+			output.TagName = "div";
+			output.Attributes.SetAttribute("class", "row");
+		}
+	}
+```
+
 - ColumnTagHelper.cs
     ```csharp
     public class ColumnTagHelper : TagHelper
@@ -168,13 +175,14 @@
     }
     ```
 - FormGroupTagHelper.cs
-    ```csharp
-        public class FormGroupTagHelper : TagHelper
-        {
-            public override void Process(TagHelperContext context, TagHelperOutput output)
-            {
-                output.TagName = "div";
-                output.Attributes.SetAttribute("class", "form-group");
-            }
-        }
-    ```
+
+	```csharp
+		public class FormGroupTagHelper : TagHelper
+		{
+			public override void Process(TagHelperContext context, TagHelperOutput output)
+			{
+				output.TagName = "div";
+				output.Attributes.SetAttribute("class", "form-group");
+			}
+		}
+	```
